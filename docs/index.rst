@@ -36,6 +36,6 @@ This Guide is not final. Content is being added slowly but surely :)
    :caption: Upgrade
 
    upgrade
-   upgrade-to-mint-20
    upgrade-to-mint-21
    upgrade-to-mint-22
+   upgrade-to-mint-27
