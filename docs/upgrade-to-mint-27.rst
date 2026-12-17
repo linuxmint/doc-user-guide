@@ -4,20 +4,17 @@ How to upgrade to Linux Mint 27
 
 This page explains how to upgrade from Linux Mint 22.3 to Linux Mint 27.
 
-First, refresh your cache and install the Upgrade Tool by typing the following commands in a terminal:
+First, refresh your cache, install the Upgrade Tool and check its version by typing the following commands in a terminal:
 
 .. code-block:: bash
 
 	apt update
 	apt install mintupgrade
-
-Make sure the Upgrade Tool is version **2026.12.17.1** or later. To check its version, type the following command:
-
-.. code-block:: bash
-
 	apt version mintupgrade
 
-If your version is older, wait for the new version to reach your mirror, or switch to the official mirror (packages.linuxmint.com).
+.. warning::
+
+	The Upgrade Tool needs to be version **2026.12.17.1** or later. If your version is older, wait for the new version to reach your mirror, or switch to the official mirror (packages.linuxmint.com).
 
 Then type the following command to launch the Upgrade Tool:
 
