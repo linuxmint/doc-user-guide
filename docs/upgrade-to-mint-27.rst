@@ -11,6 +11,14 @@ First, refresh your cache and install the Upgrade Tool by typing the following c
 	apt update
 	apt install mintupgrade
 
+Make sure the Upgrade Tool is version **2026.12.17.1** or later. To check its version, type the following command:
+
+.. code-block:: bash
+
+	apt version mintupgrade
+
+If your version is older, wait for the new version to reach your mirror, or switch to the official mirror (packages.linuxmint.com).
+
 Then type the following command to launch the Upgrade Tool:
 
 .. code-block:: bash
