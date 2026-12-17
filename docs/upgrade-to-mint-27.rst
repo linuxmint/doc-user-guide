@@ -60,7 +60,7 @@ The upgrade keeps the configuration files you modified in `/etc/`. When a packag
 
 You can also restore files individually from the Timeshift snapshot you made prior to upgrading.
 
-If you use **Wine** with the multimedia codecs, the upgrade can remove the 64-bit version of Wine and keep a few multimedia packages at their old versions. To reinstall it and update these packages, type the following command after the upgrade:
+If you use **Wine** with the multimedia codecs, the upgrade can remove the 64-bit version of Wine. To reinstall it, type the following command after the upgrade:
 
 .. code-block:: bash
 
